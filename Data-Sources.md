@@ -14,7 +14,7 @@
 
 ### Notes
 
-1. "Program" includes censuses and surveys. Censuses are performed every 5 years at the end of the year. Surveys are performed yearly for every state except Alaska.
+1. "Program" includes censuses and surveys. Censuses are performed every 5 years at the end of the year. Surveys are performed annually or bi-annually for every state except Alaska.
 
 ## [Cattle Death Loss](https://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1625)
 
