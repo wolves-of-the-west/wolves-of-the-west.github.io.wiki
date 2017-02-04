@@ -23,8 +23,9 @@
 
 ### Cons
 
-1. Only 3 years are accounted for: 2005, 2006, 2011.
+1. Only 2 years are accounted for: 2006 & 2011.
 1. Wolf losses (and perhaps others?) are unconfirmed.
+1. Reports are released every 5 years.
 
 # U.S. Fish & Wildlife Service
 
