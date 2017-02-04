@@ -4,7 +4,6 @@
 
 ### Pros
 
-1. 8 years of inventory data (2008&ndash;2016).
 1. 27 years of loss data (1988&ndash;2015).
 1. A wealth of additional information.
 
