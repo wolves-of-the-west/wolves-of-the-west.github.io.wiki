@@ -24,6 +24,7 @@
 ### Cons
 
 1. Only 2 years are accounted for: 2006 & 2011.
+1. 2006 data lacks wolf breakdown: only has a US total.
 1. Wolf losses (and perhaps others?) are unconfirmed.
 1. Reports are released every 5 years.
 
