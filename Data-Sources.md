@@ -19,13 +19,24 @@
 
 ### Pros
 
-1. Detailed loss statistics (both predator and non-predator).
+1. Detailed loss numbers (both predator and non-predator).
 
 ### Cons
 
 1. Only 2 years are accounted for: 2006 & 2011.
 1. Wolf losses (and perhaps others?) are unconfirmed.
 1. Reports are released every 5 years.
+
+## [Cattle Predator Loss](https://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1427)
+
+### Pros
+
+1. Detailed predator loss numbers.
+
+### Cons
+
+1. Lack non-predator loss details.
+1. Are losses confirmed?
 
 # U.S. Fish & Wildlife Service
 
