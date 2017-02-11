@@ -23,8 +23,8 @@
 
 ### Cons
 
-1. Only 2 years are accounted for: 2006 & 2011.
-1. 2006 lacks wolf breakdown: only has total.
+1. Only 2 years are accounted for: 2005 & 2010.
+1. 2005 lacks wolf breakdown: only has total.
 1. Wolf losses (and perhaps others?) are unconfirmed.
 1. Reports are released every 5 years.
 
@@ -37,8 +37,9 @@
 ### Cons
 
 1. Lack non-predator loss details.
-1. 1996 lacks a wolf breakdown: only has a total and regional total.
-1. 2001 lacks wolf breakdown: only has total.
+1. 1995 lacks a wolf breakdown: only has a total and regional total.
+1. 1995 lacks total losses for cattle and calves; however, this may be pulled from Quickstats.
+1. 2000 lacks wolf breakdown: only has total.
 1. Are losses confirmed?
 
 # U.S. Fish & Wildlife Service
