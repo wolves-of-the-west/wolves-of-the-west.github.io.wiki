@@ -1,5 +1,5 @@
 # Link
-http://quickstats.nass.usda.gov/results/B2FEC19B-4DA9-33FD-955B-DBB71DE16A7E
+http://quickstats.nass.usda.gov/results/143B9556-D0AE-3A11-A045-8D7FE7FFA87F
 
 # Instructions
 1. Go to https://quickstats.nass.usda.gov.
@@ -16,7 +16,6 @@ Domain | `TOTAL`, `INVENTORY OF CATTLE, INCL CALVES`, `INVENTORY OF SHEEP, INCL 
 Geographic Level | `STATE`
 State | `COLORADO`, `IDAHO`, `MONTANA`, `OREGON`, `WASHINGTON`, `WYOMING`
 Year | `1988` &ndash; Current
-Period Type | `ANNUAL`
 
 3. Click Get Data.
 4. Click Spreadsheet to download the data.
