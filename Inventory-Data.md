@@ -1,5 +1,5 @@
 # Link
-http://quickstats.nass.usda.gov/results/84B2BF02-690C-3C71-850C-9DCFE381DE88
+http://quickstats.nass.usda.gov/results/15A231E1-9F96-3CF1-A1A0-9C32DC87AE76
 
 # Instructions
 1. Go to https://quickstats.nass.usda.gov.
@@ -10,12 +10,12 @@ Field | Value
 Sector | `ANIMALS & PROUCTS`
 Group | `LIVESTOCK`
 Commodity | `CATTLE` and `SHEEP`
-Category | `INVENTORY`
-Data Item | `CATTLE, INCL CALVES - INVENTORY` and `SHEEP, INCL LAMBS - INVENTORY`
-Domain | `TOTAL`
+Category | `INVENTORY`, `CALF CROP`, `LAMB CROP`
+Data Item | `CATTLE, INCL CALVES - INVENTORY`, `SHEEP, INCL LAMBS - INVENTORY`, `CATTLE - CALF CROP, MEASURED IN HEAD`, `SHEEP - LAMB CROP, MEASURED IN HEAD`
 Geographic Level | `STATE`
 State | `COLORADO`, `IDAHO`, `MONTANA`, `OREGON`, `WASHINGTON`, `WYOMING`
 Year | `1988` &ndash; Current
+Period Type | `ANNUAL`
 
 3. Click Get Data.
 4. Click Spreadsheet to download the data.
