@@ -1,4 +1,4 @@
-# USDA/NASS (United States Department of Agriculture/National Agricultural Statistics Service)
+# USDA (United States Department of Agriculture)
 
 ## [USDA/NASS QuickStats Ad-hoc Query Tool](https://quickstats.nass.usda.gov)
 
@@ -41,6 +41,10 @@
 1. 1995 lacks total losses for cattle and calves; however, this may be pulled from Quickstats.
 1. 2000 lacks wolf breakdown: only has total.
 1. Are losses confirmed?
+
+## [NAHMS General Studies](https://www.aphis.usda.gov/aphis/ourfocus/animalhealth/monitoring-and-surveillance/nahms/nahms_general_studies)
+
+Need to analyze.
 
 # U.S. Fish & Wildlife Service
 
